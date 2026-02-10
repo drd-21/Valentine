@@ -147,12 +147,10 @@ function randomText() {
 
 /* ---------- CHAOS MODE ---------- */
 function chaosMove() {
-    if (button2.style.position !== 'absolute') {
-        button2.style.position = 'absolute';
-    }
+    button2.style.position = 'fixed';
 
-    const maxX = container.clientWidth - button2.offsetWidth;
-    const maxY = container.clientHeight - button2.offsetHeight;
+    const maxX = window.innerWidth - button2.offsetWidth;
+    const maxY = window.innerHeight - button2.offsetHeight;
 
     button2.style.left = Math.random() * maxX + 'px';
     button2.style.top = Math.random() * maxY + 'px';
@@ -185,4 +183,5 @@ function typeMessage(text, element, speed = 50) {
 
 </body>
 </html>
+
 
